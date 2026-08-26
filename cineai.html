@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CineAI 博主站 · 亿点实力 yyds</title>
+  <meta name="description" content="CineAI 博主站：一套出片底座，每位博主一个独立工作台。从选题、成稿、合规红线到数字人成片和发布转化，一条链路跑完，已经在运营的博主内容产线。">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
+  <style>
+    /* —— 本页私有：数字带 / 五步链路 / 双形态对照 —— */
+    .cine-stats { background: var(--elev); border-block: 1px solid var(--line); padding: 40px 0; }
+    .cine-stats .wrap { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+    .cine-stat b { display: block; font-size: clamp(30px, 3.4vw, 44px); letter-spacing: -0.04em; line-height: 1.1; }
+    .cine-stat b em { font-style: normal; color: var(--red); }
+    .cine-stat span { display: block; margin-top: 6px; color: var(--muted); font-size: 13px; }
+
+    .flow { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; margin-top: 8px; }
+    .flow article {
+      position: relative; padding: 22px 18px 20px; background: var(--elev);
+      border: 1px solid var(--line); border-radius: var(--radius);
+    }
+    .flow article + article::before {
+      content: "→"; position: absolute; left: -14px; top: 26px;
+      color: var(--red); font-weight: 700;
+    }
+    .flow i { font-size: 22px; color: var(--red); }
+    .flow strong { display: block; margin: 10px 0 6px; font-size: 16px; letter-spacing: -0.02em; }
+    .flow p { margin: 0; color: var(--muted); font-size: 13px; }
+    .flow .tag {
+      display: inline-block; margin-top: 10px; padding: 2px 8px; border-radius: 999px;
+      background: color-mix(in srgb, var(--red) 9%, transparent);
+      color: var(--red); font-size: 11px; font-weight: 700;
+    }
+
+    .dual { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .dual article {
+      background: var(--elev); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 28px;
+    }
+    .dual h3 { margin: 0 0 4px; font-size: 20px; letter-spacing: -0.02em; }
+    .dual .sub { margin: 0 0 16px; color: var(--red); font-size: 12px; font-weight: 700; letter-spacing: 0.08em; }
+    .dual ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+    .dual li { color: var(--muted); font-size: 14px; padding-left: 20px; position: relative; }
+    .dual li::before { content: "✓"; position: absolute; left: 0; color: var(--red); font-weight: 700; }
+
+    @media (max-width: 900px) {
+      .cine-stats .wrap { grid-template-columns: 1fr; gap: 20px; }
+      .flow { grid-template-columns: 1fr 1fr; }
+      .flow article + article::before { content: none; }
+      .dual { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="logo" href="index.html"><img src="assets/logo.png" alt="yyds 亿点实力"></a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="services.html">服务</a>
+        <a href="cases.html">案例</a>
+        <a href="cineai.html" aria-current="page">博主站</a>
+        <a href="about.html">关于</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" data-theme-toggle type="button" aria-label="切换主题"></button>
+        <a class="btn btn-primary" href="contact.html">商务合作</a>
+        <button class="icon-btn menu-btn" data-menu type="button" aria-label="打开菜单" aria-expanded="false"><i class="ph ph-list"></i></button>
+      </div>
+    </div>
+  </header>
+  <div class="mobile-panel" data-panel>
+    <a href="index.html">首页</a>
+    <a href="services.html">服务</a>
+    <a href="cases.html">案例</a>
+    <a href="cineai.html" aria-current="page">博主站</a>
+    <a href="about.html">关于</a>
+    <a href="contact.html">商务合作</a>
+  </div>
+
+  <main id="main">
+    <header class="page-hero wrap">
+      <p class="kicker">CineAI 博主站</p>
+      <h1>内容产线的瓶颈不是出片，<br>是能发出去的成片</h1>
+      <p>大多数 AI 出片工具比拼"生成得多快"。操盘一个账号的真实瓶颈在后面：稿子过不过红线、脸和声音是不是本人的、成片过不过审、发出去有没有人看。CineAI 博主站按这条真实链路设计——一套出片底座，每位博主一个独立工作台，从选题一路管到发布转化。</p>
+    </header>
+
+    <section class="cine-stats" aria-label="运营数据">
+      <div class="wrap">
+        <div class="cine-stat">
+          <b><em>7</em> 个博主站</b>
+          <span>同一底座在运营的独立前台，人设、红线、脸与声各自隔离</span>
+        </div>
+        <div class="cine-stat">
+          <b><em>1</em> 条链路</b>
+          <span>选题 → 成稿 → 红线 → 出片 → 发布，不换工具不倒文件</span>
+        </div>
+        <div class="cine-stat">
+          <b><em>数</em>小时开新站</b>
+          <span>骨架一键起站，填进定位与红线即可冒烟出第一支片</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="what">
+      <article class="svc">
+        <img src="assets/studio-cineai.jpg" alt="夜间内容工作台：双屏时间线、摄影机与分镜卡片">
+        <div>
+          <h2>一套底座，N 个博主站</h2>
+          <p class="lede">不是把所有博主塞进同一个后台。底座负责出片、渲染和物料分发；每位博主有自己的站、自己的人设、自己的合规红线和自己的脸与声。差异收敛在一处配置，互不串味。</p>
+          <ul>
+            <li>
+              <strong>人设写进工作流</strong>
+              <span>定位、口吻、受众和红线词是配置不是提示词。成稿按人设写，红线词在成稿期一道门拦下，不带进拍摄和渲染。</span>
+            </li>
+            <li>
+              <strong>密钥不出服务端</strong>
+              <span>出片请求经博主站服务端代理到出图、配音、渲染等模型服务，浏览器和博主侧看不到任何底层密钥。</span>
+            </li>
+            <li>
+              <strong>新博主低成本起站</strong>
+              <span>站点骨架一键生成，品牌色、助手昵称、平台开关按博主定制，接上底座数小时内可出第一支冒烟片。</span>
+            </li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>按生产顺序排的工作台，不是工具堆</h2>
+        <p class="lede">页面跟着内容生产的顺序走。每一步的产出就是下一步的输入，中间不需要人工搬运文件。</p>
+        <div class="flow">
+          <article>
+            <i class="ph ph-radar"></i>
+            <strong>选题</strong>
+            <p>热点追踪加选题判断，先决定这条该不该做，再进脚本。</p>
+          </article>
+          <article>
+            <i class="ph ph-pen-nib"></i>
+            <strong>成稿</strong>
+            <p>按人设写口播稿，中英文按词边界切分，字幕断句自然。</p>
+          </article>
+          <article>
+            <i class="ph ph-shield-warning"></i>
+            <strong>红线</strong>
+            <p>合规门只设在成稿一处：该拦的在这里拦，出片信任上游。</p>
+            <span class="tag">单点把关</span>
+          </article>
+          <article>
+            <i class="ph ph-film-strip"></i>
+            <strong>出片</strong>
+            <p>数字人或真人素材进渲染队列，配音、字幕、包装合成 MP4。</p>
+            <span class="tag">异步队列</span>
+          </article>
+          <article>
+            <i class="ph ph-paper-plane-tilt"></i>
+            <strong>发布</strong>
+            <p>成片镜像到云端直链分发，账号矩阵与陪跑服务接在后面。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <article class="svc-stack">
+        <img src="assets/studio-live.jpg" alt="口播拍摄现场：机位、灯光与产品台">
+        <h2>两种出片形态，按博主授权选</h2>
+        <p class="lede">有人愿意真人出镜，有人只授权肖像和声音。两条路线在同一个底座上跑，不是两套系统。</p>
+        <div class="dual">
+          <article>
+            <p class="sub">真人 A 卷</p>
+            <h3>实拍素材进合成链</h3>
+            <ul>
+              <li>博主的实拍口播作为素材上传，绕开本机窄上行直传云端</li>
+              <li>剪辑、字幕、包装在渲染队列里完成，出片稳定不超时</li>
+              <li>适合愿意出镜、对真实感要求高的 IP</li>
+            </ul>
+          </article>
+          <article>
+            <p class="sub">数字人口播</p>
+            <h3>授权肖像与声纹</h3>
+            <ul>
+              <li>授权肖像出镜，参考音频克隆声纹，不传声则回落预设音色</li>
+              <li>没有授权脸的账号，口播任务直接拦下，不用别人的脸顶替</li>
+              <li>适合精力有限、日更压力大的博主</li>
+            </ul>
+          </article>
+        </div>
+      </article>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>为"天天要出片"做的工程底子</h2>
+        <p class="lede">个人 IP 日更的产线，怕的不是功能少，是跑一半断掉、成片拿不回来、密钥漏出去。这些坑我们都付过学费。</p>
+        <div class="adv-grid">
+          <article class="adv">
+            <strong>渲染走异步队列</strong>
+            <p>长至十几分钟的渲染任务进数据库队列，由常驻 worker 消化。发布新版本不打断在跑的出片，队列不丢任务。</p>
+          </article>
+          <article class="adv">
+            <strong>成片多线镜像</strong>
+            <p>成片自动镜像到对象存储出绝对直链，弱网环境多条线路取片，不因为某条 CDN 抖动就取不回素材。</p>
+          </article>
+          <article class="adv">
+            <strong>多模型互备</strong>
+            <p>出图、出视频、配音、视觉判官分别接多家服务，余额与配额有哨兵监控，单一服务商故障或欠费不整线停摆。</p>
+          </article>
+          <article class="adv">
+            <strong>数据沉淀在库</strong>
+            <p>选题、稿件、成片和发布状态全程入库，media-hub 生命周期视图可回溯每条内容的去向，复盘有据可查。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap">
+        <h2>给下一位博主开工作台</h2>
+        <p>把赛道、人设和现有账号发过来。我们按博主站骨架接 CineAI 底座，先冒烟出第一支片，再和直播陪跑或矩阵运营拼成一条增长链路。</p>
+        <a class="btn btn-light" href="contact.html">商务合作</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div>
+        <a class="logo" href="index.html"><img src="assets/logo.png" alt="yyds 亿点实力"></a>
+        <p>全域数字化增长伙伴<br>汇聚亿点力量，实现价值突破</p>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="services.html#live">直播业务陪跑</a></li>
+          <li><a href="services.html#ip">IP 孵化及代运营</a></li>
+          <li><a href="services.html#brand">品牌打造及舆情管理</a></li>
+          <li><a href="services.html#ai">AI 技术赋能</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>公司</h3>
+        <ul>
+          <li><a href="cases.html">服务案例</a></li>
+          <li><a href="cineai.html">CineAI 博主站</a></li>
+          <li><a href="about.html">关于亿点实力</a></li>
+          <li><a href="contact.html">商务合作</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap legal">
+      <span>© <span data-year>2026</span> 亿点实力 yyds</span>
+      <span>数字时代的得力助手</span>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
